@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🫧 Welcome to My Digital Sphere 🌐
+# ｡˚○ Welcome to My Digital Sphere 🌐
 ### **Abdelrahman "Zheyn" Abdellatif**
 *Software Sciences & Multimedia Student @ ANU | Creator, Designer & Developer*
 
